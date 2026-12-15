@@ -27,7 +27,7 @@
 3. 双击运行 `DrComLite.exe`：
    - 若 **「TUN 共存与冲突体检」** 提示原版 `DrMain.exe` / `DrClient.exe` 仍在运行，先点击 **「停止原版 Dr.COM」**。
    - 插上有线网线，选择你的物理有线网卡（例如 Realtek / Intel / Killer 等），输入学号和密码点击 **「连接校园网」**。
-   - 建议在代理工具的 TUN 配置中将 `stack` 设为 `mixed`，并将认证服务器 `202.38.210.131/32` 加入 `route-exclude-address`。
+
 
 ### 方式二：源码运行
 需要 Python 3.10+（Windows 64 位）与 Npcap：
