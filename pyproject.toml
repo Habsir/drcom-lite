@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drcom-lite"
+version = "1.0.0"
+description = "Lightweight, TUN-friendly SCUT Dr.COM 802.1X client for Windows"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "psutil>=5.9.0",
+    "Pillow>=10.0.0",
+]
+
+[project.scripts]
+drcom-lite-cli = "cli:main"
